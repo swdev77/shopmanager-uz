@@ -44,9 +44,9 @@
     --on-fill: #ffffff;
     --on-fill-muted: #e1edf7;
     --logo-filter: none;
-    --brand-gradient: linear-gradient(100deg, #0c4e8c 0%, #0c81e4 30%, #5b21b6 60%, #009e2f 85%, #0c81e4 100%);
+    --brand-gradient: linear-gradient(100deg, #0c4e8c 0%, #5b21b6 100%);
     /* To'q ko'k (--fill-strong) fon ustidagi gradient — ikkala rejimda bir xil */
-    --brand-gradient-on-fill: linear-gradient(100deg, #6cb8f6 0%, #3d9cf0 30%, #c4b5fd 60%, #4ade80 85%, #6cb8f6 100%);
+    --brand-gradient-on-fill: linear-gradient(100deg, #6cb8f6 0%, #c4b5fd 100%);
     color-scheme: light;
 
     /* Typography */
@@ -111,7 +111,7 @@
         --disabled-text: #3a5068;
         --fill-strong: #0c4e8c;
         --logo-filter: brightness(0) invert(1);
-        --brand-gradient: linear-gradient(100deg, #6cb8f6 0%, #3d9cf0 30%, #a78bfa 60%, #2bd46a 85%, #6cb8f6 100%);
+        --brand-gradient: linear-gradient(100deg, #3d9cf0 0%, #a78bfa 100%);
         color-scheme: dark;
     }
 }
@@ -138,7 +138,7 @@
     --disabled-text: #3a5068;
     --fill-strong: #0c4e8c;
     --logo-filter: brightness(0) invert(1);
-    --brand-gradient: linear-gradient(100deg, #6cb8f6 0%, #3d9cf0 30%, #a78bfa 60%, #2bd46a 85%, #6cb8f6 100%);
+    --brand-gradient: linear-gradient(100deg, #3d9cf0 0%, #a78bfa 100%);
     color-scheme: dark;
 }
 
