@@ -40,9 +40,9 @@
 - **ShopManager Update (7.14 MB, Updater):** Mavjud ShopManager dasturini 2.50 talqiniga yangilash paketi.
   URL: https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/ShopManager-v2.50-update.exe
 - **Cashier Setup (48 MB, Installer):** Kassa (savdo nuqtasi / sotuvchi terminali) uchun maxsus o'rnatish paketi.
-  URL: https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/Cashier-Setup-2.33.2025.exe
-- **Cashier Update (6 MB, Updater):** Kassir dasturini 2.33.2025 talqiniga yangilash paketi.
-  URL: https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/Cashier-update-2.33.2025.exe
+  URL: https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/Cashier-v2.50-setup.exe
+- **Cashier Update (5.63 MB, Updater):** Kassir dasturini 2.50 talqiniga yangilash paketi.
+  URL: https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/Cashier-v2.50-update.exe
 
 ## Drayver va utilitalar (Drivers & Utilities)
 - **XPrinter drayveri v7.77 (3.6 MB, RAR):** XPrinter chek va yorliq printerlari uchun Windows drayveri.

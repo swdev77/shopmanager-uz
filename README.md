@@ -30,7 +30,7 @@ Sayt orqali foydalanuvchilar GitHub Releases'da joylashgan quyidagi o'rnatish (i
 | **ShopManager Client** | `CLIENT_SETUP` | ~20.2 MB | Installer | Tarmoq orqali ishlovchi ishchi stansiyalar uchun (Firebird 5.0 client) |
 | **ShopManager Update** | `UPDATE_SETUP` | ~7.14 MB | Updater | Mavjud ShopManager dasturini yangi talqinga yangilash |
 | **Cashier Setup** | `CASHIER_SETUP` | ~48 MB | Installer | Savdo nuqtasi (kassir) terminali uchun maxsus o'rnatish paketi |
-| **Cashier Update** | `CASHIER_UPDATE` | ~6 MB | Updater | Kassir dasturini yangi talqinga yangilash |
+| **Cashier Update** | `CASHIER_UPDATE` | ~5.63 MB | Updater | Kassir dasturini yangi talqinga yangilash |
 
 ### Tizim talablari
 - **Operatsion tizim:** Windows 7, 8, 10, 11

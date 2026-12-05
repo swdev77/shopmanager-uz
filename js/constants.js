@@ -27,17 +27,17 @@ const DOWNLOAD_LINKS = {
     type: "Updater"
   },
   CASHIER_SETUP: {
-    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/Cashier-Setup-2.33.2025.exe",
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/Cashier-v2.50-setup.exe",
     name: "Cashier Setup",
-    version: "2.33.2025", // Cashier v2.50 relizida hali yo'q
+    // version: "v2.50",
     size: "48 MB",
     type: "Installer"
   },
   CASHIER_UPDATE: {
-    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/Cashier-update-2.33.2025.exe",
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/Cashier-v2.50-update.exe",
     name: "Cashier Update",
-    version: "2.33.2025", // Cashier v2.50 relizida hali yo'q
-    size: "6 MB",
+    // version: "v2.50",
+    size: "5.63 MB",
     type: "Updater"
   },
   // Drayver va utilitalar (XPrinter — xprinter.com.ua, qolganlari GitHub Release "utils")
@@ -70,7 +70,7 @@ document.addEventListener('includesLoaded', function() {
       btn.href = link.url;
       const versionEl = btn.closest('.download-card')?.querySelector('[data-version]');
       if (versionEl) {
-        versionEl.textContent = `${link.version || APP_VERSION} • ${link.size} • ${link.type}`;
+        versionEl.textContent = `${APP_VERSION} • ${link.size} • ${link.type}`;
       }
     }
   });
