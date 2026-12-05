@@ -1,42 +1,42 @@
 // Application Constants  
-const APP_VERSION = "2.33.2025";
+const APP_VERSION = "2.50";
 const GITHUB_REPO = "https://github.com/swdev77/shopmanager-uz";
 const GITHUB_RELEASES = "https://github.com/swdev77/shopmanager-uz/releases";
 
 // Download Links Constants
 const DOWNLOAD_LINKS = {
   FULL_SETUP: {
-    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/ShopManager-full-Setup-2.33.2025.exe",
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/ShopManager-v2.50-full-setup.exe",
     name: "ShopManager Full Setup",
-    // version: "v2.33.2025",
-    size: "99 MB",
+    // version: "v2.50",
+    size: "92 MB",
     type: "Installer"
   },
   CLIENT_SETUP: {
-    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/ShopManager-client-Setup-2.33.2025.exe",
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/ShopManager-v2.50-client-setup.exe",
     name: "ShopManager Client Setup",
-    // version: "v2.33.2025",
-    size: "59 MB",
+    // version: "v2.50",
+    size: "20 MB",
     type: "Installer"
   },
   UPDATE_SETUP: {
-    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/ShopManager-update-2.33.2025.exe",
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/ShopManager-v2.50-update.exe",
     name: "ShopManager Update Setup",
-    // version: "v2.33.2025",
-    size: "5 MB",
+    // version: "v2.50",
+    size: "7 MB",
     type: "Updater"
   },
   CASHIER_SETUP: {
     url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/Cashier-Setup-2.33.2025.exe",
     name: "Cashier Setup",
-    // version: "v2.33.2025",
+    version: "2.33.2025", // Cashier v2.50 relizida hali yo'q
     size: "48 MB",
     type: "Installer"
   },
   CASHIER_UPDATE: {
     url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.33.2025/Cashier-update-2.33.2025.exe",
     name: "Cashier Update",
-    // version: "v2.33.2025",
+    version: "2.33.2025", // Cashier v2.50 relizida hali yo'q
     size: "6 MB",
     type: "Updater"
   }
@@ -51,7 +51,7 @@ document.addEventListener('includesLoaded', function() {
       btn.href = link.url;
       const versionEl = btn.closest('.download-card')?.querySelector('[data-version]');
       if (versionEl) {
-        versionEl.textContent = `${APP_VERSION} • ${link.size} • ${link.type}`;
+        versionEl.textContent = `${link.version || APP_VERSION} • ${link.size} • ${link.type}`;
       }
     }
   });

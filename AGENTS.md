@@ -29,7 +29,7 @@ Ushbu fayl AI modellar va avtonom dasturlash agentlari (Antigravity, Claude Code
 4. **Muhim qoida:** `sections/*.html` ichidagi DOM elementlari bilan ishlaydigan har qanday JavaScript kodi `DOMContentLoaded` emas, balki **`includesLoaded`** hodisasiga bog'lanishi shart! Aks holda DOM elementlari hali yuklanmagan bo'ladi.
 
 ### 2.2. Yuklab olish havolalari va talqinlar (`js/constants.js`)
-- `APP_VERSION` o'zgaruvchisi joriy dastur talqinini belgilaydi (masalan, `"2.33.2025"`).
+- `APP_VERSION` o'zgaruvchisi joriy dastur talqinini belgilaydi (masalan, `"2.50"`).
 - `DOWNLOAD_LINKS` obyekti 5 ta yuklab olish paketini saqlaydi:
   - `FULL_SETUP` — ShopManager Full (Firebird 5.0 server va DB bilan)
   - `CLIENT_SETUP` — ShopManager Client (Firebird 5.0 client bilan)
@@ -47,7 +47,7 @@ Ushbu fayl AI modellar va avtonom dasturlash agentlari (Antigravity, Claude Code
 | Fayl | Holati (`index.html` da) | Vazifasi |
 | :--- | :--- | :--- |
 | `sections/header.html` | **Faol** | Sticky Conversion Header (shisha effektli `backdrop-filter`), logotip, menyu, telefon va yashil CTA |
-| `sections/hero.html` | **Faol** | Asosiy sarlavha, versiya nishoni (`v2.33.2025`), CTA tugmalar va suzuvchi kartochkali abstrakt illyustratsiya |
+| `sections/hero.html` | **Faol** | Asosiy sarlavha, versiya nishoni (`v2.50`), CTA tugmalar va suzuvchi kartochkali abstrakt illyustratsiya |
 | `sections/metrics.html` | *Izohga olingan* | 4 ta asosiy ko'rsatkich bloki (`100% Internetsiz`, `5 ta paket`, `4 GB RAM`, `FB 5.0`) |
 | `sections/features.html` | **Faol** (`#features`) | Interaktiv funksiyalar tablari (`Chakana savdo`, `Ombor nazorati`, `Analitika`, `Mijozlar / CRM`) va jonli UI maketlari |
 | `sections/hardware.html` | **Faol** (`#hardware`) | Uskunalar mosligi paneli (Windows kompyuter, shtrix-kod skaneri, chek printeri, tarozi, pul qutisi, lokal tarmoq) |

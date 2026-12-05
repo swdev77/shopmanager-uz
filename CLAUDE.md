@@ -25,7 +25,7 @@ python -m http.server 8080  # muqobil
 5. **Faol bo'limlar** `index.html` dagi izohga olinmagan `data-include` lar bilan belgilanadi (hozir: header, hero, features, hardware, download, faq, cta, footer). `metrics`, `trust`, `testimonials`, `pricing`, `contact` — izohga olingan zaxira qoliplar. Bo'limni yoqish = `index.html` dagi izohni olib tashlash (+ fallback HTML qo'shish).
 
 ## Talqin (versiya) yangilash — barcha joylar
-Versiya qatori (masalan `2.33.2025`) bir nechta joyda qo'lda yozilgan; JS faqat download kartochkalarini yangilaydi. Hammasini sinxron o'zgartiring (`grep -rn "2.33.2025" .` bilan tekshiring):
+Versiya qatori (masalan `2.50`) bir nechta joyda qo'lda yozilgan; JS faqat download kartochkalarini yangilaydi. Hammasini sinxron o'zgartiring (`grep -rn "2.50" .` bilan tekshiring):
 - `js/constants.js` — `APP_VERSION`, har bir `DOWNLOAD_LINKS[*].url` va `size`.
 - `index.html` — JSON-LD (`softwareVersion`, `downloadUrl`), fallback download kartochkalari, hero badge, footer.
 - `sections/hero.html` (badge) va `sections/footer.html` ("Talqin: v…").
