@@ -48,9 +48,9 @@
 - **XPrinter drayveri v7.77 (3.6 MB, RAR):** XPrinter chek va yorliq printerlari uchun Windows drayveri.
   URL: https://www.xprinter.com.ua/image/data/tovar/download/XPrinter%20Driver%20Setup%20V7.77.rar
 - **Штрих-Принт Lite (15.3 MB, ZIP):** Штрих-Принт etiketka chop etuvchi tarozilarga tovarlar (PLU) ro'yxatini yuklash va sozlash dasturi (rus tilida).
-  URL: https://github.com/swdev77/shopmanager-uz/releases/download/others/ShtrihPrintSetupLiteRus.zip
+  URL: https://github.com/swdev77/shopmanager-uz/releases/download/utils/ShtrihPrintSetupLiteRus.zip
 - **FastReport dizayneri (2.2 MB, 7z):** Chek, yorliq va hisobot shablonlarini tahrirlash dasturi.
-  URL: https://github.com/swdev77/shopmanager-uz/releases/download/others/designfr.7z
+  URL: https://github.com/swdev77/shopmanager-uz/releases/download/utils/designfr.7z
 
 ## Tizim talablari (System Requirements)
 - **OS:** Windows 7, 8, 10, 11

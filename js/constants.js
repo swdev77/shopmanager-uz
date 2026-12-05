@@ -40,7 +40,7 @@ const DOWNLOAD_LINKS = {
     size: "6 MB",
     type: "Updater"
   },
-  // Drayver va utilitalar (XPrinter — xprinter.com.ua, qolganlari GitHub Release "others")
+  // Drayver va utilitalar (XPrinter — xprinter.com.ua, qolganlari GitHub Release "utils")
   XPRINTER_DRIVER: {
     url: "https://www.xprinter.com.ua/image/data/tovar/download/XPrinter%20Driver%20Setup%20V7.77.rar",
     name: "XPrinter drayveri",
@@ -48,13 +48,13 @@ const DOWNLOAD_LINKS = {
     type: "RAR"
   },
   SHTRIH_PRINT: {
-    url: "https://github.com/swdev77/shopmanager-uz/releases/download/others/ShtrihPrintSetupLiteRus.zip",
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/utils/ShtrihPrintSetupLiteRus.zip",
     name: "Штрих-Принт (Lite)",
     size: "15.3 MB",
     type: "ZIP"
   },
   FASTREPORT_DESIGNER: {
-    url: "https://github.com/swdev77/shopmanager-uz/releases/download/others/designfr.7z",
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/utils/designfr.7z",
     name: "FastReport dizayneri",
     size: "2.2 MB",
     type: "7z"
