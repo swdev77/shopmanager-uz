@@ -9,21 +9,21 @@ const DOWNLOAD_LINKS = {
     url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/ShopManager-v2.50-full-setup.exe",
     name: "ShopManager Full Setup",
     // version: "v2.50",
-    size: "92 MB",
+    size: "91.7 MB",
     type: "Installer"
   },
   CLIENT_SETUP: {
     url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/ShopManager-v2.50-client-setup.exe",
     name: "ShopManager Client Setup",
     // version: "v2.50",
-    size: "20 MB",
+    size: "20.2 MB",
     type: "Installer"
   },
   UPDATE_SETUP: {
     url: "https://github.com/swdev77/shopmanager-uz/releases/download/v2.50/ShopManager-v2.50-update.exe",
     name: "ShopManager Update Setup",
     // version: "v2.50",
-    size: "7 MB",
+    size: "7.14 MB",
     type: "Updater"
   },
   CASHIER_SETUP: {
@@ -39,6 +39,25 @@ const DOWNLOAD_LINKS = {
     version: "2.33.2025", // Cashier v2.50 relizida hali yo'q
     size: "6 MB",
     type: "Updater"
+  },
+  // Drayver va utilitalar (XPrinter — xprinter.com.ua, qolganlari GitHub Release "others")
+  XPRINTER_DRIVER: {
+    url: "https://www.xprinter.com.ua/image/data/tovar/download/XPrinter%20Driver%20Setup%20V7.77.rar",
+    name: "XPrinter drayveri",
+    size: "3.6 MB",
+    type: "RAR"
+  },
+  SHTRIH_PRINT: {
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/others/ShtrihPrintSetupLiteRus.zip",
+    name: "Штрих-Принт (Lite)",
+    size: "15.3 MB",
+    type: "ZIP"
+  },
+  FASTREPORT_DESIGNER: {
+    url: "https://github.com/swdev77/shopmanager-uz/releases/download/others/designfr.7z",
+    name: "FastReport dizayneri",
+    size: "2.2 MB",
+    type: "7z"
   }
 };
 

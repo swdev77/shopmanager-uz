@@ -1116,6 +1116,94 @@ footer[id] {
     color: var(--charcoal);
 }
 
+/* Drayver va utilitalar ro'yxati (.faq-item accordion ichida) */
+.tools {
+    margin-bottom: var(--space-xl);
+}
+
+.tools-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: var(--space-base);
+    padding: var(--space-base) 0;
+    border-top: 1px solid var(--hairline-soft);
+}
+
+.tools-item:first-child {
+    border-top: none;
+    padding-top: 0;
+}
+
+.faq-item__body a.tools-item__btn {
+    color: var(--ink-deep);
+    text-decoration: none;
+}
+
+.tools-item__icon {
+    margin-bottom: 0;
+}
+
+.tools-item__name {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--ink-deep);
+}
+
+.tools-item__desc {
+    margin-top: 2px;
+    font-size: 14px;
+    line-height: 1.43;
+    color: var(--charcoal);
+}
+
+.tools-item__meta {
+    margin-top: 4px;
+    font-size: 12px;
+    line-height: 1.33;
+    color: var(--steel);
+}
+
+.tools-note {
+    margin-top: var(--space-base);
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--steel);
+}
+
+.tools-note a {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+@media (max-width: 539px) {
+    .tools-item {
+        grid-template-columns: auto 1fr;
+    }
+
+    .tools-item__btn {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+}
+
+/* Yuklab olish bo'limidagi ogohlantirish yo'riqnomasi (.faq-item uslubida) */
+.download-help {
+    max-width: 840px;
+    margin: 0 auto var(--space-xl);
+}
+
+.download-help ol {
+    list-style: decimal;
+    padding-left: var(--space-xl);
+    margin: var(--space-md) 0;
+}
+
+.download-help li + li {
+    margin-top: var(--space-sm);
+}
+
 /* 12. FAQ Accordion (faq-accordion-item: 16px radius, 24px padding, flat)
    ========================================================================== */
 .faq-list {
