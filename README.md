@@ -26,9 +26,9 @@ Sayt orqali foydalanuvchilar GitHub Releases'da joylashgan quyidagi o'rnatish (i
 
 | Paket nomi | Kalit (`data-download`) | Hajmi | Turi | Tavsifi |
 | :--- | :--- | :--- | :--- | :--- |
-| **ShopManager Full** | `FULL_SETUP` | ~92 MB | Installer | To'liq o'rnatish paketi (ma'lumotlar bazasi va Firebird 5.0 server bilan) |
-| **ShopManager Client** | `CLIENT_SETUP` | ~20 MB | Installer | Tarmoq orqali ishlovchi ishchi stansiyalar uchun (Firebird 5.0 client) |
-| **ShopManager Update** | `UPDATE_SETUP` | ~7 MB | Updater | Mavjud ShopManager dasturini yangi talqinga yangilash |
+| **ShopManager Full** | `FULL_SETUP` | ~91.7 MB | Installer | To'liq o'rnatish paketi (ma'lumotlar bazasi va Firebird 5.0 server bilan) |
+| **ShopManager Client** | `CLIENT_SETUP` | ~20.2 MB | Installer | Tarmoq orqali ishlovchi ishchi stansiyalar uchun (Firebird 5.0 client) |
+| **ShopManager Update** | `UPDATE_SETUP` | ~7.14 MB | Updater | Mavjud ShopManager dasturini yangi talqinga yangilash |
 | **Cashier Setup** | `CASHIER_SETUP` | ~48 MB | Installer | Savdo nuqtasi (kassir) terminali uchun maxsus o'rnatish paketi |
 | **Cashier Update** | `CASHIER_UPDATE` | ~6 MB | Updater | Kassir dasturini yangi talqinga yangilash |
 
